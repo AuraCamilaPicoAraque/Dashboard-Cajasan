@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Cajasan</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Control de Documentos Recibidos</h2>
+
+    <!-- PANEL DE FILTROS POR SELECCIÓN -->
+    <div class="filter-panel">
+        <div class="filter-group">
+            <label>Filtrar por Empresa:</label>
+            <select id="filterEmpresa" onchange="applyFilters()">
+                <option value="todos">Todas las empresas</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label>Tipo de Documento:</label>
+            <select id="filterTipo" onchange="applyFilters()">
+                <option value="todos">Todos</option>
+                <option value="Factura Electrónica">Factura Electrónica</option>
+                <option value="Nómina">Nómina</option>
+                <option value="Nota Crédito">Nota Crédito</option>
+            </select>
+        </div>
+        <div class="filter-group">
+            <label>Búsqueda Rápida (NIT/Factura):</label>
+            <input type="text" id="quickSearch" placeholder="Escriba aquí..." oninput="applyFilters()">
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Fecha Recepción</th>
+                    <th>Remitente / Empresa</th>
+                    <th>NIT</th>
+                    <th>No. Documento</th>
+                    <th>Clasificación</th>
+                    <th>Asunto del Correo</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- Se llena desde script.js -->
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script/script.js"></script>
+</body>
+</html>

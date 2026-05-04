@@ -1,0 +1,12 @@
+[
+  {
+    "fecha": "03/05/2026",
+    "remitente": "Servientrega S.A.",
+    "nit": "890200106",
+    "factura": "35098797",
+    "tipo": "Factura Electrónica",
+    "asunto_completo": "Envío de Factura Electrónica de Venta No. 35098797",
+    "cuerpo_correo": "Señores CAJASAN, adjuntamos la factura correspondiente a los servicios logísticos...",
+    "estado": "Recibido"
+  }
+]
